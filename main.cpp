@@ -32,20 +32,34 @@ void square_value() {
     (void)square;
 }
 
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}
+
 extern "C" int cedar_signal();
-extern "C" void gentle_willow();
-extern "C" void noble_kite();
-extern "C" void calm_thicket();
-extern "C" void noble_ember();
+extern "C" void quiet_kite();
+extern "C" void mellow_delta();
+extern "C" void prime_thorn();
 
 int main() {
     sum_range();
     fibonacci_step();
     count_spaces();
     square_value();
-    gentle_willow();
-    noble_kite();
-    calm_thicket();
-    noble_ember();
+    balanced_sum();
+    integer_sqrt();
+    quiet_kite();
+    mellow_delta();
+    prime_thorn();
     return cedar_signal();
 }
